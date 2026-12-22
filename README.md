@@ -97,12 +97,9 @@ fills in the project name and copyright year in `NOTICE`.
 
 ## Two conventions worth knowing before you start
 
-**Attribution.** Commits made with an assistant's help carry that agent's
-default trailer — Claude Code's is `Co-Authored-By: Claude
-<noreply@anthropic.com>` — and an agent without one uses the same
-`<AGENT> <MODEL> <EMAIL>` shape. Pull request descriptions carry **no** trailer.
-The `<email>` is required: GitHub only renders a trailer as co-authorship when
-one is present. See `AGENTS.md`.
+**Attribution.** Follow the [organisation attribution rule](https://github.com/shinobi-dosho/.github/blob/main/AGENTS.md#attribution-commit-trailers-yes-pr-trailers-no).
+Assistant-assisted commits end with a plain-text `Assisted-by: <LLM> <MODEL>`
+trailer. Pull request descriptions carry no assistant trailer.
 
 **Links in files Sphinx renders.** `CONTRIBUTING.md` is included in the docs
 build, so relative links to repo-root files (`AGENTS.md`, `CODE_OF_CONDUCT.md`)
